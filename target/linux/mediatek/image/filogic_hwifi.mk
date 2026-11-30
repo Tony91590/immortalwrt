@@ -168,7 +168,7 @@ define Device/tenda_be12-pro
   DEVICE_MODEL := BE12 Pro
   DEVICE_DTS := mt7987a-tenda-be12-pro
   DEVICE_DTS_DIR := ../dts
-  DEVICE_PACKAGES := mt798x-2p5g-phy-firmware-internal blkid airoha-en8811h-firmware kmod-phy-airoha-en8811h kmod-mt7992-firmware
+  DEVICE_PACKAGES := mt798x-2p5g-phy-firmware-internal $(MTK_WIFI7_MT7992_BE7200_PKGS) blkid airoha-en8811h-firmware kmod-phy-airoha-en8811h kmod-mt7992-firmware
   UBINIZE_OPTS := -E 5
   BLOCKSIZE := 128k
   PAGESIZE := 2048
