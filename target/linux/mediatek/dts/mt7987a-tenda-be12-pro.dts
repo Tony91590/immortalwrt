@@ -354,10 +354,8 @@
 	pcie@0,0 {
 		reg = <0x0000 0 0 0 0>;
 		device_type = "pci";
-		#address-cells = <3>;
-		#size-cells = <2>;
 
-		wifi@0,0 {
+		mt7992@0,0 {
 			compatible = "mediatek,mt76";
 			reg = <0x0000 0 0 0 0>;
 
